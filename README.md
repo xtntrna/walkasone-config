@@ -1,2 +1,3 @@
 # walkasone-config
-walkasone dynamic config &amp; update manifests (GitHub Pages)
+
+walkasone dynamic config & update manifests served at https://config.walkas.one
