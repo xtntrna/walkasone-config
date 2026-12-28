@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "version": "0.2.12",
+      "line": "cfg-0001",
+      "snapshot": 2
+    }
+  ]
+}

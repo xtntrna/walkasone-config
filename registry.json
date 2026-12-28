@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "base_url": "https://config.walkas.one",
+  "trusted_keys": {
+    "walkas-2026-01": "wIbLsZCoZI+C6F+AnG+egIyLXpBF+1KIi8sEuaRnMlc="
+  },
+  "channels": {
+    "cfg-0001": {
+      "status": "active"
+    }
+  }
+}

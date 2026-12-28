@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "line": "cfg-0001",
+  "version": 2,
+  "payload": {
+    "tools": {
+      "surrealdb": {
+        "version": "4.0.2",
+        "url": "https://download.surrealdb.com/v4.0.2/surreal-v4.0.2.windows-amd64.exe",
+        "sha256": "f99d36bc5e527f483ef010eb8a35ba9f663a3ffc27a7238225823cf03391941c",
+        "size": 287273984,
+        "manual_file": "surreal-v4.0.2.windows-amd64.exe"
+      },
+      "nodejs": {
+        "version": "24.24.0",
+        "minimum_version": "20.19.0",
+        "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip",
+        "mirror_url": "https://npmmirror.com/mirrors/node/v24.24.0/node-v24.24.0-win-x64.zip",
+        "sha256": "97cde0e6f2bfc44422cdb37ea507ca06f257b8bd70852ee532d44684e46561fc",
+        "manual_file": "node-v24.24.0-win-x64.zip"
+      },
+      "opencode": {
+        "version": "2.6.7",
+        "wrapper_url": "https://registry.npmmirror.com/@opencode/cli/-/cli-2.6.7.tgz",
+        "wrapper_fallback_url": "https://registry.npmjs.org/@opencode/cli/-/cli-2.6.7.tgz",
+        "wrapper_integrity": "sha512-T+EDqxKaa84+A3nfkIGPg6V6GTpHe8lCbeSGCMDELCbX3D9B+IzOW4+i9diM8sOx45HVUWwgrtdYBTQQz3cTkA==",
+        "wrapper_file": "cli-2.6.7.tgz",
+        "platform_url": "https://registry.npmmirror.com/@opencode/cli-windows-x64/-/cli-windows-x64-2.6.7.tgz",
+        "platform_fallback_url": "https://registry.npmjs.org/@opencode/cli-windows-x64/-/cli-windows-x64-2.6.7.tgz",
+        "platform_integrity": "sha512-GcyU7j+4Q8SWX3unm+/15bhkp2e82zMCCzvdGmG5zKze8OoqFB4UDuElAtQDwLVEPezRTOd1kTsw5kGzkyQsFg==",
+        "platform_file": "cli-windows-x64-2.6.7.tgz"
+      }
+    }
+  }
+}
